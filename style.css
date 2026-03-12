@@ -1,7 +1,9 @@
 body {
-    font-family: Arial;
+    
+  font-family: "Times New Roman", Times, serif;
     margin: 0;
     background-color: #f4f4f4;
+    font size:
 }
 
 header {
@@ -44,10 +46,10 @@ nav ul li a {
 }
 
 .box {
-    background: white;
+    background: cyan;
     padding: 20px;
     width: 200px;
-    border: 1px solid #ddd;
+    border: 1px groove #ddd;
 }
 
 footer {
